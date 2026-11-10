@@ -1,11 +1,11 @@
 Running the following version of UD tools:
-commit b39dc4111bb13658bc0c204b48bb78b492e45d2b
+commit 59781c63b5b1c2ba74cd2b965d93f371e1c9d36a
 Author: Dan Zeman <zeman@ufal.mff.cuni.cz>
-Date:   Tue May 5 17:01:41 2026 +0200
+Date:   Tue Nov 10 13:08:27 2026 +0100
 Evaluating the following revision of UD_Latgalian-Cairo:
-commit a1aaacc5523d0a470d7bc27325bae4b9f75ba94b
-Merge: 8eb46e5 1e0e535
+commit 4238f10ba7f55533272b153fda4a29a532d6f1b7
 Author: Dan Zeman <zeman@ufal.mff.cuni.cz>
+Date:   Wed May 6 13:14:38 2026 +0200
 CoNLL-U data file regular expression = '(.+)-ud-(train|dev|test)\.conllu'
 Language-treebank code (from CoNLL-U file name) = 'ltg_cairo'
 Language code (from CoNLL-U file name) = 'ltg'
