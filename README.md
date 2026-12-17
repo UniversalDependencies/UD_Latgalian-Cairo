@@ -19,10 +19,18 @@ This work was supported by the State Research Programme's project [Research on M
 
 
 # Changelog
+
+* 2027-05-15 v2.20
+  * Changes in XPOS from upstream treebank.
+  * Bugfixes, including translation of the last sentence.
+  * _tikt_ is an AUX.
+  
 * 2025-11-15 v2.17
   * _byut_ is an AUX.
+  
 * 2025-05-15 v2.16
   * Introduced `ExtPos` feature.
+  
 * 2024-11-15 v2.15
   * Introduced `advmod:neg` for negation particles and `advmod:emph` for various other particles.
   * DET/PRON distinction is now done by lexeme, not by syntax tree.
